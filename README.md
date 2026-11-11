@@ -1,115 +1,192 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Jatin Adlak — Python developer, Generative AI and machine learning enthusiast" />
-  <img src="./assets/network.gif" width="100%" alt="Animated binary field with signals travelling through a network" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:172554,100:2563eb&height=220&section=header&text=JATIN%20ADLAK&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=PYTHON%20DEVELOPER%20%7C%20COMPUTER%20VISION%20%7C%20AI%20ENTHUSIAST&descSize=14&descAlignY=59&animation=fadeIn" width="100%" alt="Jatin Adlak — Python Developer and AI Enthusiast" />
 </p>
 
 <p align="center">
-  <a href="#about">About</a> · <a href="#stack">Tech stack</a> · <a href="#project">Featured build</a> · <a href="#activity">GitHub activity</a> · <a href="#connect">Connect</a>
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1200&color=60A5FA&center=true&vCenter=true&width=720&lines=Building+Python-powered+applications.;Exploring+computer+vision+and+Generative+AI.;Learning.+Experimenting.+Building." width="90%" alt="Building Python-powered applications. Exploring computer vision and Generative AI." />
 </p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-Developer-111827?style=flat-square&amp;logo=python&amp;logoColor=67E8F9" alt="Python developer" />
-  <img src="https://img.shields.io/badge/Focus-Generative_AI-111827?style=flat-square&amp;logoColor=67E8F9" alt="Focus: Generative AI" />
-  <img src="https://img.shields.io/badge/Exploring-Machine_Learning-111827?style=flat-square" alt="Exploring machine learning" />
-</p>
-
-<a id="about"></a>
-## 01 / About
-
-I'm **Jatin Adlak**, a Computer Science student interested in **Python development, machine learning, and generative AI**. I enjoy exploring how intelligent systems work and turning that learning into practical applications.
-
-My interests connect **data, computer vision, and web development**—from working with Python libraries to building platforms that bring AI features into everyday workflows.
-
-| Direction | What I’m exploring |
-| :--- | :--- |
-| Intelligent applications | AI-powered features with practical use cases |
-| Computer vision | Image processing and face recognition |
-| Python development | Data workflows and backend applications |
-| Continuous learning | Generative AI, ML tools, and cloud AI concepts |
-
-<a id="stack"></a>
-## 02 / Tools of the trade
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,c,cpp,html,css,django,tensorflow,git,github,vscode,mongodb,mysql,firebase,gcp&amp;theme=dark&amp;perline=8" alt="Python, JavaScript, C, C++, HTML, CSS, Django, TensorFlow, Git, GitHub, VS Code, MongoDB, MySQL, Firebase, Google Cloud" />
-</p>
-
-| Layer | Technologies |
-| :--- | :--- |
-| Languages | Python · JavaScript · C · C++ · HTML · CSS |
-| Backend & ML | Django · TensorFlow |
-| Data & vision | NumPy · Pandas · OpenCV · face_recognition |
-| Databases | MongoDB · MySQL |
-| Platforms & workflow | Git · GitHub · VS Code · Firebase · Google Cloud · Antigravity |
-| Featured project stack | React · Node.js, alongside Python, Django, and MongoDB |
-
-<a id="project"></a>
-## 03 / Featured build
-
-### Pixel — Photography Club Social Platform
-
-**A place for college photography communities to connect and share their work.** Pixel brings social interaction, photography content, and face recognition into one club-focused platform.
-
-| Capability | Project scope |
-| :--- | :--- |
-| Community interaction | Social media-style interaction for photography club members |
-| Content sharing | Dynamic publishing and sharing of photography content |
-| Member access | Authentication system |
-| Computer vision | Face recognition functionality |
-| Persistence | MongoDB database integration |
-
-**Technologies:** Python · Django · React · Node.js · MongoDB · ML libraries
-
-[Explore my repositories →](https://github.com/Jatin-adlak?tab=repositories)
-
-<details>
-<summary><b>Explore the project's functional areas</b></summary>
-
-The diagram groups the features described above; it does not claim a verified deployment architecture.
-
-```mermaid
-flowchart TD
-    A["Pixel platform"] --> B["Member authentication"]
-    A --> C["Photography community"]
-    C --> D["Content sharing"]
-    C --> E["Social interaction"]
-    A --> F["Face recognition"]
-    A --> G["MongoDB persistence"]
-```
-
-</details>
-
-## 04 / Certifications
-
-- **Microsoft Azure AI-900**
-- **Oracle OCI AI Professional**
-
-<a id="activity"></a>
-## 05 / GitHub activity
 
 <p align="center">
   <a href="https://github.com/Jatin-adlak">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Jatin-adlak&amp;show_icons=true&amp;hide_border=false&amp;border_radius=0&amp;bg_color=090b10&amp;title_color=67e8f9&amp;icon_color=67e8f9&amp;text_color=b3c1d3&amp;border_color=283346&amp;rank_icon=github" alt="Jatin Adlak's GitHub statistics" />
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jatin-adlak&amp;layout=compact&amp;hide_border=false&amp;border_radius=0&amp;bg_color=090b10&amp;title_color=67e8f9&amp;text_color=b3c1d3&amp;border_color=283346" alt="Language distribution across analysed repositories" />
+    <img src="https://img.shields.io/badge/GitHub-Jatin--adlak-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/jatin-adlak/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:jaiadlakwww@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Say_Hello-0D1117?style=for-the-badge&logo=gmail&logoColor=60A5FA" alt="Email Jatin" />
   </a>
 </p>
 
 <p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Jatin-adlak&amp;bg_color=090b10&amp;color=b3c1d3&amp;line=67e8f9&amp;point=f4f7fb&amp;area=true&amp;area_color=183b46&amp;hide_border=true&amp;radius=0" alt="Recent GitHub contribution activity graph" />
-</p>
-
-<sub>Cards are generated by external services and may occasionally be unavailable. Language distribution reflects analysed code, not proficiency; public cards may not include private contributions.</sub>
-
-<a id="connect"></a>
-## 06 / Let's connect
-
-Interested in **Python, computer vision, or AI-powered applications**? Let’s exchange ideas.
-
-<p>
-  <a href="https://www.linkedin.com/in/jatin-adlak/"><img src="https://img.shields.io/badge/LinkedIn-Jatin_Adlak-111827?style=for-the-badge&amp;logo=linkedin&amp;logoColor=67E8F9" alt="Connect with Jatin Adlak on LinkedIn" /></a>
-  <a href="https://github.com/Jatin-adlak"><img src="https://img.shields.io/badge/GitHub-Jatin--adlak-111827?style=for-the-badge&amp;logo=github&amp;logoColor=67E8F9" alt="Jatin Adlak on GitHub" /></a>
+  <a href="#01--about">About</a> ·
+  <a href="#02--technical-toolkit">Toolkit</a> ·
+  <a href="#03--selected-projects">Projects</a> ·
+  <a href="#04--education">Education</a> ·
+  <a href="#06--github-activity">Activity</a>
 </p>
 
 ---
 
-<p align="center"><samp>Curiosity → Code → Experiment → Learn</samp></p>
+## 01 / About
+
+I'm **Jatin Adlak**, a B.Tech Computer Science student at **Sri Aurobindo Institute of Technology**, based in **Indore, India**.
+
+I build with **Python and Django**, with project experience in **computer vision, backend development, REST APIs, and database management**. I'm also developing my knowledge of **machine learning and generative AI**.
+
+My projects include a face recognition system for a photography platform and backend functionality for my college's Training & Placement Portal.
+
+> Interested in opportunities to learn, collaborate, and contribute to practical AI-driven applications.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Development</h3>
+      <p>Python applications, Django backends, REST APIs, and SQL databases.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Exploration</h3>
+      <p>Computer vision, automated image retrieval, machine learning, and generative AI.</p>
+    </td>
+  </tr>
+</table>
+
+## 02 / Technical toolkit
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,django,opencv,mysql,mongodb,git,github,vscode,firebase&theme=dark&perline=6" alt="Python, C, C++, Django, OpenCV, MySQL, MongoDB, Git, GitHub, VS Code, Firebase" />
+</p>
+
+| Area | Technologies & skills |
+| :--- | :--- |
+| Programming | Python · C · C++ |
+| Backend development | Django · REST APIs |
+| Computer vision | OpenCV · Face recognition · Image retrieval |
+| Databases | SQL · MongoDB |
+| Development tools | Git · GitHub · VS Code |
+| Additional tools | Firebase · Codex · Claude · Antigravity · Google Docs |
+| Professional skills | Problem solving · Team collaboration · Communication · Leadership |
+
+## 03 / Selected projects
+
+### PIXEL / Photography Club Website
+
+**Face recognition for automated image retrieval.**  
+`January 2026 — May 2026`
+
+Developed and integrated a face recognition system using **Python, OpenCV, and AI models** to support automated image retrieval for the photography club website.
+
+| Focus | Contribution |
+| :--- | :--- |
+| Computer vision | Developed and integrated face recognition functionality |
+| Image discovery | Applied recognition to automated image retrieval |
+| Backend & integration | Worked with a stack including Django/FastAPI and REST APIs |
+
+**Project stack:** `Python` `OpenCV` `Django / FastAPI` `REST APIs`
+
+---
+
+### TRAINING & PLACEMENT PORTAL / College Website
+
+**Backend development and database management.**  
+`July 2025 — December 2025`
+
+Developed backend logic and database functionality for the college's **Training & Placement Portal**, using **Python, Django, and SQL**.
+
+| Focus | Contribution |
+| :--- | :--- |
+| Backend logic | Built application functionality using Python and Django |
+| Data management | Worked on SQL database management and data handling |
+| Reliability | Developed backend functionality with system reliability in mind |
+
+**Project stack:** `Python` `Django` `SQL`
+
+<!-- Replace the link below with individual project URLs when available. -->
+
+[**Explore my repositories ↗**](https://github.com/Jatin-adlak?tab=repositories)
+
+## 04 / Education
+
+### B.Tech / Computer Science
+**Sri Aurobindo Institute of Technology**  
+July 2023 — Present · **CGPA: 8.20**
+
+| Qualification | Institution / Board | Academic year | Result |
+| :--- | :--- | :--- | :--- |
+| Class XII · PCM | Career Academy, Indore · MPBSE | 2022–2023 | **88.4%** |
+| Class X | Career Academy, Indore · MPBSE | 2020–2021 | **95%** |
+
+## 05 / Certifications & achievements
+
+**CLOUD & AI**
+
+- Microsoft Azure Fundamentals — **AZ-900**
+- Microsoft Azure AI Fundamentals — **AI-900 & AI-901**, as listed in my CV
+- Oracle **OCI AI Professional Certification**
+- Completed the **Google Cloud Arcade Program** · June–December 2025
+
+**ACADEMICS & LEADERSHIP**
+
+- **Semester Topper** · 2023–2024 & 2025–2026
+- **Class Representative** · Third Year
+- **Core Team Member** · PIXEL, College Photography Club
+- **Core Team Member** · GRID, Student-Led Tech Club
+
+## 06 / GitHub activity
+
+<p align="center">
+  <a href="https://github.com/Jatin-adlak?tab=overview">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jatin-adlak&theme=github_dark" width="98%" alt="GitHub contribution history — click to view on GitHub" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Jatin-adlak?tab=repositories">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Jatin-adlak&theme=github_dark" width="48%" alt="GitHub statistics — click to view repositories" />
+  </a>
+  <a href="https://github.com/Jatin-adlak?tab=repositories">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Jatin-adlak&theme=github_dark" width="48%" alt="Repository language distribution" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Jatin-adlak?tab=overview">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jatin-adlak&bg_color=0d1117&color=94a3b8&line=3b82f6&point=93c5fd&area=true&area_color=172554&hide_border=true" width="98%" alt="Recent GitHub contribution activity" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>Charts depend on external services and may occasionally be unavailable. Language distribution describes repositories, not proficiency.</sub>
+  <br />
+  <a href="https://github.com/Jatin-adlak?tab=overview"><b>View activity directly on GitHub ↗</b></a>
+</p>
+
+## 07 / Beyond the code
+
+**Photography** keeps me observant. **Cricket** keeps me engaged.  
+**AI and emerging technologies** keep me curious.
+
+I speak **English, Hindi, and Marathi** and enjoy contributing to student communities through **PIXEL** and **GRID**.
+
+## 08 / Let's connect
+
+I'm interested in **Python development, computer vision, AI projects, and opportunities to grow through practical work**.
+
+<p>
+  <a href="https://www.linkedin.com/in/jatin-adlak/">
+    <img src="https://img.shields.io/badge/LinkedIn-Jatin_Adlak-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="Jatin Adlak on LinkedIn" />
+  </a>
+  <a href="mailto:jaiadlakwww@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Let's_Talk-0D1117?style=for-the-badge&logo=gmail&logoColor=60A5FA" alt="Email Jatin Adlak" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <code>01000010 01010101 01001001 01001100 01000100</code>
+  <br /><br />
+  <samp>Understand → Build → Experiment → Improve</samp>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:172554,100:2563eb&height=100&section=footer" width="100%" alt="" />
